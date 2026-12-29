@@ -164,6 +164,7 @@ public class verifPage extends javax.swing.JFrame {
         if (fromPage != null) {
             fromPage.setVisible(false);
           }   
+        this.dispose();
         } 
         else {
             JOptionPane.showMessageDialog(this, wrongMsg, errTitle, JOptionPane.ERROR_MESSAGE);
